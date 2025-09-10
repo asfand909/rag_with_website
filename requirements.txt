@@ -1,0 +1,10 @@
+langchain
+langchain-openai
+google-genai
+selenium
+webdriver-manager
+beautifulsoup4
+requests
+faiss-cpu
+python-dotenv
+langchain-google-genai
